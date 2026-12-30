@@ -1,0 +1,20 @@
+{
+  "name": "dfcode_remote",
+  "package": "dfcode-remote",
+  "version": "1.0.0",
+  "title": "مكتبة dfcode_remote للغة APL",
+  "description": "مكتبة dfcode_remote للغة APL. كلمات عربية للغة APL تلف حزمة dfcode_remote.",
+  "entry": "dfcode_remote_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dfcode-remote"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dfcode_remote"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dfcode_remote"
+}
